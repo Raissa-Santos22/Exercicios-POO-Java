@@ -5,3 +5,4 @@ class SobrescritaAnimal {
     // a classe mãe é essa , e o metodo é emitirSom
 
 }
+
